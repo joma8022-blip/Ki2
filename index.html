@@ -1,29 +1,31 @@
 <!doctype html>
 <html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#191511">
-<title>Снимаю ваши особенные моменты — запись на съёмку</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171310"><title>Особенные моменты · Запись на съёмку</title>
 <style>
-* { box-sizing: border-box }
-body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; background: #191511 }
-main { position: relative; width: min(100vw, 56.25vh); width: min(100vw, 56.25dvh); aspect-ratio: 9/16; background: url(poster.jpg) center/cover }
-video { display: block; width: 100%; height: 100% }
-a { position: absolute; left: 30%; top: 78.8%; width: 40%; height: 7%; min-height: 44px; border-radius: 100px }
-a:focus-visible { outline: 3px solid white; outline-offset: 2px }
+*{box-sizing:border-box}body{margin:0;background:#171310;color:white;font-family:system-ui,sans-serif;min-height:100vh;min-height:100dvh;display:grid;place-items:center}
+main{position:relative;width:min(100vw,56.25vh);width:min(100vw,56.25dvh);aspect-ratio:9/16;background:#201a16 url(cover.jpg) center/cover}
+video{width:100%;height:100%;display:block}
+.book{position:absolute;top:79%;left:50%;transform:translateX(-50%);min-height:44px;width:max-content;max-width:95%;padding:.75em 1.4em;display:flex;align-items:center;justify-content:center;gap:.55em;border:1px solid #b5f0c8;border-radius:4em;background:#126139;color:#fff;text-decoration:none;font-size:clamp(.9rem,4vw,1.1rem);font-weight:650;box-shadow:0 4px 20px #0005}
+.book svg{width:1.25em;height:1.25em;flex:none}
+.book:hover,.book:focus-visible{background:#197b48;outline:2px solid white;outline-offset:3px}
+.book:active{transform:translateX(-50%) scale(.97)}
+@media(prefers-reduced-motion:no-preference){.book{animation:invite 1.3s ease-out 5.3s 2}@keyframes invite{from{box-shadow:0 0 0 0 #91e6ad90}to{box-shadow:0 0 0 12px #91e6ad00}}}
+.play{position:absolute;bottom:3%;left:50%;transform:translateX(-50%);border:1px solid #ffffff80;border-radius:2rem;color:white;background:#211c19ed;padding:.7rem 1rem;cursor:pointer;white-space:nowrap}
 </style>
-</head>
-<body>
-<main aria-label="Снимаю ваши особенные моменты. Свадьбы, мероприятия, важные события.">
-<video muted playsinline preload="auto" poster="poster.jpg" aria-label="Свадебная фото- и видеосъёмка"><source src="wedding.mp4" type="video/mp4"></video>
-<a href="https://wa.me/79774206678?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%20%D0%BB%D0%B8%20%D0%BC%D0%BE%D1%8F%20%D0%B4%D0%B0%D1%82%D0%B0%3F%0A%D0%94%D0%B0%D1%82%D0%B0%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F%3A%20" aria-label="Записывайтесь на съёмку в WhatsApp"></a>
+<main aria-label="Снимаю ваши особенные моменты. Свадьбы и мероприятия">
+<video muted playsinline webkit-playsinline loop preload="auto" poster="cover.jpg" src="shoot.mp4" aria-label="Свадебный фотограф делает снимок"></video>
+<a class="book" href="https://wa.me/79774206678?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%20%D0%BB%D0%B8%20%D0%BC%D0%BE%D1%8F%20%D0%B4%D0%B0%D1%82%D0%B0%3F%0A%D0%94%D0%B0%D1%82%D0%B0%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F%3A%20"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 11.8a9 9 0 0 1-13.2 8l-4.7 1.1 1.2-4.5A9 9 0 1 1 21 11.8Z"/><path d="M8 7.5c-.7 1.3.3 3.8 2.4 5.9s4.4 2.9 5.7 2.1l.7-1.4-2.6-1.4-.9 1c-1.5-.6-2.9-2-3.3-3.2l.9-.8-1.3-2.8Z" fill="currentColor" stroke="none"/></svg>Записаться в WhatsApp</a>
+<button class="play" hidden type="button">▶ Смотреть анимацию</button>
 </main>
 <script>
-const video = document.querySelector('video');
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  video.play().catch(() => { video.hidden = true; video.style.display = 'none'; });
+const video=document.querySelector('video');
+const play=document.querySelector('.play');
+async function start(){
+  try { await video.play(); play.hidden=true; }
+  catch { play.hidden=false; }
 }
+play.addEventListener('click',start);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){play.hidden=false;}else{start();}
 </script>
-</body>
 </html>
